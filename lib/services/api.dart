@@ -8,7 +8,7 @@ class ApiService {
 
 
   Future<List<Recipe>> getRecipes() async {
-    await Future.delayed(const Duration(seconds: 6)); //  animaciis sanaxavad
+    await Future.delayed(const Duration(seconds: 6)); //  Animaciistvis
     final response = await dio.get('/recipes');
     final List recipeList = response.data['recipes'];
     return recipeList.map((json) => Recipe.fromJson(json)).toList();

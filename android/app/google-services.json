@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "5674339925",
+    "project_id": "finaluriflutter",
+    "storage_bucket": "finaluriflutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:5674339925:android:f35dea2ad962fce2e4cedc",
+        "android_client_info": {
+          "package_name": "com.example.qvizi_34"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdwQivn6t2gqK1W6oipX8CyhlwX1XnlnU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
